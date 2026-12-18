@@ -1,0 +1,11 @@
+# 3D models
+
+Models I designed for 3D printing, mostly replacement parts. Each folder has the printable STL, the Fusion 360 source (`.f3d`) and a README with print settings.
+
+| Model | What it is |
+|---|---|
+| [whirlpool-w10681442-button-carrier](whirlpool-w10681442-button-carrier/) | Push-button carrier (Start/Pause + drain buttons) for Whirlpool / Hotpoint / Bauknecht front-loading washing machines |
+
+## Licence
+
+[CC BY-NC 4.0](LICENSE): free to print, share and remix with credit, but not for commercial use.

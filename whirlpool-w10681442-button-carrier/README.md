@@ -1,0 +1,29 @@
+# Whirlpool W10681442 push-button carrier
+
+Replacement for the right-hand push-button set ("silver") on Whirlpool / Hotpoint / Bauknecht front-loading washing machines. It carries two buttons:
+
+- **Start/Pause**: the pointed button
+- **Drain / cancel** (Löschen/Abpumpen): the rectangular button
+
+Also sold as **481010731859**, **C00309727** and **C00517478**.
+
+Modelled from a broken original with calipers and scans. It isn't a copy of the moulded part, but it fits and works the same way.
+
+## Files
+
+- `washer-button-carrier.stl`: ready to print
+- `washer-button-carrier.f3d`: Fusion 360 source. Key dimensions are user parameters (`post_len` prong length, `cap_depth` button height, `post_w` prong width, `cap_chamfer` front edge).
+
+## Printing
+
+- Material: PETG (ASA or ABS also work; the original is ABS)
+- Layer height: 0.16 mm
+- Orientation: button faces down on the plate
+- No supports needed
+- Set **bottom surface pattern** to monotonic. The default concentric pattern can leave a visible gap in the button faces.
+
+## Fit notes
+
+- Button face to prong tip: 19.75 mm
+- Button pitch: 21.80 mm
+- If the buttons don't press the switches, try a slightly longer `post_len`. If they rub in the panel holes, shrink the caps a little.
