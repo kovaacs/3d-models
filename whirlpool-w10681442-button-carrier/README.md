@@ -22,7 +22,8 @@ Modelled from a broken original with calipers and scans. It isn't a copy of the 
 - Material: PETG (ASA or ABS also work; the original is ABS)
 - Layer height: 0.16 mm
 - Orientation: button faces down on the plate
-- No supports needed
+- Supports: **needed**. Auto tree supports (tree hybrid, 35° threshold), everywhere, not just from the plate.
+- Support interface in a second material: PLA against the PETG part, 0 mm top gap, 2 interface layers each side, so it peels off cleanly. Needs a prime tower. With only one material, use a 0.16–0.2 mm top Z distance instead.
 - Set **bottom surface pattern** to monotonic. The default concentric pattern can leave a visible gap in the button faces.
 
 ## Fit notes
