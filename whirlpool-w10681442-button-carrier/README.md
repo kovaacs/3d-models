@@ -7,6 +7,8 @@ Replacement for the right-hand push-button set ("silver") on Whirlpool / Hotpoin
 
 Also sold as **481010731859**, **C00309727** and **C00517478**.
 
+![Printed carrier installed in the washing machine panel](installed.jpg)
+
 Modelled from a broken original with calipers and scans. It isn't a copy of the moulded part, but it fits and works the same way.
 
 ## Files
