@@ -11,7 +11,8 @@ Modelled from a broken original with calipers and scans. It isn't a copy of the 
 
 ## Files
 
-- `washer-button-carrier.stl`: ready to print
+- `washer-button-carrier.3mf`: the Bambu Studio project I actually printed (Bambu Lab X2D, 0.4 mm nozzle, 0.16 mm High Quality, monotonic bottom surface, textured plate). Open it and print, or switch the printer profile.
+- `washer-button-carrier.stl`: the same part as a plain mesh, for any slicer
 - `washer-button-carrier.f3d`: Fusion 360 source. Key dimensions are user parameters (`post_len` prong length, `cap_depth` button height, `post_w` prong width, `cap_chamfer` front edge).
 
 ## Printing
