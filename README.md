@@ -5,6 +5,7 @@ Models I designed for 3D printing, mostly replacement parts. Each folder has the
 | Model | What it is |
 |---|---|
 | [whirlpool-w10681442-button-carrier](whirlpool-w10681442-button-carrier/) | Push-button carrier (Start/Pause + drain buttons) for Whirlpool / Hotpoint / Bauknecht front-loading washing machines |
+| [behringer-sq10-rack-ear](behringer-sq10-rack-ear/) | 19" rack ear for the Behringer SQ-10 (remix of SulzArt's Behringer rack ears, with the rack holes moved) |
 
 ## Licence
 
