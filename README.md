@@ -10,3 +10,7 @@ Models I designed for 3D printing, mostly replacement parts. Each folder has the
 ## Licence
 
 [CC BY-NC 4.0](LICENSE): free to print, share and remix with credit, but not for commercial use.
+
+## Disclaimer
+
+Not affiliated with or endorsed by any of the manufacturers mentioned. Brand names and part numbers are used only to say what each part fits, and belong to their owners. These are hobby prints: use them at your own risk.
